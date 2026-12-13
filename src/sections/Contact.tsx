@@ -9,7 +9,7 @@ const socialLinks = [
   },
   {
     name: 'LinkedIn',
-    url: 'https://www.linkedin.com/company/SEU_LINK_AQUI',
+    url: 'https://www.linkedin.com/company/nexgine-labs/about/?viewAsMember=true',
   },
 ]
 
