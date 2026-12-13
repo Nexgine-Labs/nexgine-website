@@ -22,15 +22,6 @@ function Navbar() {
            alt="Nexgine Labs"
            className="h-10 w-auto object-contain"
            />
-
-          <div className="flex flex-col">
-            <span className="text-sm font-bold tracking-[0.2em] text-white">
-              NEXGINE
-            </span>
-            <span className="text-[10px] tracking-[0.35em] text-gray-400">
-              LABS
-            </span>
-          </div>
         </a>
 
         <div className="hidden items-center gap-10 md:flex">
