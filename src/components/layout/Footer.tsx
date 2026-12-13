@@ -1,4 +1,5 @@
 import { ArrowUpRight, ArrowUp } from 'lucide-react'
+import nexgineLogo from "../../assets/images/nexgine-logo.png"
 
 const navigationLinks = [
   { label: 'About', href: '#about' },
@@ -26,11 +27,12 @@ function Footer() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-3">
           <div>
             <a href="#" className="inline-flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-indigo-400/20 bg-indigo-500/10">
-                <span className="bg-gradient-to-br from-fuchsia-400 via-indigo-400 to-cyan-400 bg-clip-text text-xl font-bold text-transparent">
-                  N
-                </span>
-              </div>
+                <img
+                 src={nexgineLogo}
+                 alt='Nexgine Labs'
+                 className='h-10 w-auto object-contain'
+                 />
+              
 
               <div>
                 <span className="block text-sm font-bold tracking-[0.2em] text-white">

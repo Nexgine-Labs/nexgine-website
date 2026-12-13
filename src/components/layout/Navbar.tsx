@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Menu, X, ArrowUpRight } from 'lucide-react'
+import nexgineLogo from '../../assets/images/nexgine-logo.png'
 
 const navigationLinks = [
   { label: 'Projects', href: '#projects' },
@@ -16,9 +17,11 @@ function Navbar() {
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-8">
 
         <a href="#" className="flex items-center gap-3">
-          <span className="bg-gradient-to-r from-fuchsia-500 via-indigo-500 to-cyan-400 bg-clip-text text-3xl font-bold text-transparent">
-            N
-          </span>
+           <img
+           src={nexgineLogo}
+           alt="Nexgine Labs"
+           className="h-10 w-auto object-contain"
+           />
 
           <div className="flex flex-col">
             <span className="text-sm font-bold tracking-[0.2em] text-white">
